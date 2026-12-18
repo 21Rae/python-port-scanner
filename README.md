@@ -36,6 +36,9 @@ pip install -r requirements.txt
 
 ## Usage
 
+> 📖 For the full guide (every option, output explained, troubleshooting,
+> FAQ), see **[USAGE.md](USAGE.md)**.
+
 **Interactive mode**, where the script asks you for everything:
 
 ```
